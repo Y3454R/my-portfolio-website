@@ -11,8 +11,7 @@ export const publications = [
     title:
       "Bidirectional xLSTM with a Kolmogorov–Arnold Emission Head for Bangla Named Entity Recognition",
     authors: "S. Yeasar, et al.",
-    venue:
-      "Accepted, 29th International Conference on Computer and Information Technology (ICCIT 2026)",
+    venue: "Accepted, ICCIT 2026",
     summary:
       "A BanglaBERT → bidirectional xLSTM → CRF architecture with a Kolmogorov–Arnold Network (KAN) emission head — the first application of xLSTM to Bangla NER. Attains 85.30 ± 0.06 entity-level macro F1 on BanNERD, outperforming BiLSTM–CRF and CRF baselines.",
     link: null,
