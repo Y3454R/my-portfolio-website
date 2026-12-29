@@ -32,6 +32,6 @@ export const publications = [
     venue: "ICACE 2024",
     summary:
       "Developed an ARIMA(2,1,2)-based rainfall forecasting model using 40+ years of meteorological data from 30 stations across Bangladesh. Presented at the 7th International Conference on Advances in Civil Engineering, CUET, Bangladesh.",
-    link: "https://www.researchgate.net/profile/Samin-Yeasar-2",
+    link: "https://www.researchgate.net/publication/386904601_Capturing_Rainfall_Dynamics_The_Efficacy_of_ARIMA_Models_in_Environmental_Forecasting",
   },
 ];
